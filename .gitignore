@@ -1,0 +1,31 @@
+# Репозиторій ПУБЛІЧНИЙ: ключі, рахунки й приватні нотатки сюди не потрапляють
+.env
+.env.*
+secrets/
+LOCAL_NOTES.md
+
+# Важке й відтворюване: кеш монтажу, відео, звук
+_layers/
+_seg/
+_sheets/
+*.mp4
+*.webm
+*.mp3
+*.wav
+episodes/*/art/depth/
+episodes/*/art/_check_*
+episodes/*/voice_samples/
+
+# Чужі сторінки, сирі вивантаження API, чернетки
+episodes/*/research/
+episodes/*/photos/_search/
+research/data/
+research/sheets/
+brand/_work/
+
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.claude/
+Thumbs.db
